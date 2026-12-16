@@ -1,0 +1,21 @@
+# Dart-related files
+.dart_tool/
+pubspec.lock
+coverage/
+doc/api
+
+# Editor files
+*.iml
+*.ipr
+*.iws
+.idea/
+.zed/
+
+# AI or agent files
+.ai
+.claude
+.cursor
+.gemini
+
+# OS specific
+.DS_Store
